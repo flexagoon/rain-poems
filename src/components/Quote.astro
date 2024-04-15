@@ -1,0 +1,10 @@
+---
+const { author, name } = Astro.props;
+---
+
+<blockquote class="mb-7">
+  <div class="m-4 rounded bg-nord1 p-4 text-sm sm:text-base font-sans">
+    <slot />
+    <footer class="text-right font-serif">— {author}, <cite>{name}</cite></footer>
+  </div>
+</blockquote>
